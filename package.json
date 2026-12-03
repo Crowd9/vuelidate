@@ -40,6 +40,18 @@
     "@tootallnate/once": "^2.0.1",
     "form-data": "^3.0.5",
     "js-yaml": "^3.15.2",
-    "ws": "^7.5.11"
+    "ws": "^7.5.11",
+    "@jest/reporters": {
+      "glob": "^14.0.7"
+    },
+    "jest-config": {
+      "glob": "^14.0.7"
+    },
+    "jest-runtime": {
+      "glob": "^14.0.7"
+    },
+    "js-beautify": {
+      "glob": "^14.0.7"
+    }
   }
 }
